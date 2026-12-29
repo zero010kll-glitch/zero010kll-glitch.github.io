@@ -15,9 +15,6 @@ a:focus-visible{outline:2px solid var(--bone);outline-offset:6px}
 .frames,.scene{transition:opacity .5s ease-out}
 .dark .frames,.dark .scene.now{opacity:0;transition:opacity .16s ease-in}
 canvas{pointer-events:none}
-.langs{position:absolute;z-index:2;top:clamp(10px,2.6vh,30px);right:calc(var(--edge) - 12px)}
-.langs a{display:inline-block;padding:12px;font-size:.92rem;color:var(--ash);opacity:.75}
-.langs a[aria-current],.langs a:hover{color:var(--bone);opacity:1}
 
 .scene{position:relative;padding:12vh var(--edge)}
 .film .scene{position:absolute;inset:0;padding:0;opacity:0;pointer-events:none}
@@ -48,7 +45,7 @@ canvas{pointer-events:none}
 .frames{height:73%;-webkit-mask-image:linear-gradient(#000 76%,rgba(0,0,0,.76) 84%,rgba(0,0,0,.3) 92%,rgba(0,0,0,.08) 97%,transparent);mask-image:linear-gradient(#000 76%,rgba(0,0,0,.76) 84%,rgba(0,0,0,.3) 92%,rgba(0,0,0,.08) 97%,transparent)}
 .frames img{object-position:50% 50%}
 .frames .river{height:60%;-webkit-mask-image:linear-gradient(#000 70%,rgba(0,0,0,.7) 82%,rgba(0,0,0,.25) 93%,transparent);mask-image:linear-gradient(#000 70%,rgba(0,0,0,.7) 82%,rgba(0,0,0,.25) 93%,transparent)}
-.film .menu{justify-content:flex-start;padding:max(76px,11svh) var(--edge) clamp(26px,5svh,48px)}
+.film .menu{justify-content:flex-start;padding:max(48px,8svh) var(--edge) clamp(26px,5svh,48px)}
 .sub{margin-top:1.1rem;max-width:17em;font-size:1.06em;color:var(--bone)}
 .menu .words{margin-top:auto}
 .words .main{font-size:clamp(1.45rem,7.3vw,2.5rem)}
