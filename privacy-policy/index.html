@@ -16,7 +16,7 @@ header{padding-top:clamp(72px,16vh,150px)}
 h1{font:400 clamp(2.6rem,8vw,4.6rem)/1.02 Oranienbaum,Georgia,serif;color:#e6edf0;margin:4px 0 14px}
 .date{font-size:.95rem;color:#c3ced3}
 .lead{font-size:1.12rem;color:#e6edf0;max-width:44em;padding:28px 0 44px}
-section{display:grid;grid-template-columns:250px 1fr;gap:0 44px;padding:32px 0}
+section{display:grid;grid-template-columns:250px 1fr;gap:0 44px;padding:32px 0;border-top:1px solid rgba(230,237,240,.16)}
 h2{font:400 1.6rem/1.2 Oranienbaum,Georgia,serif;color:#e6edf0}
 p+p,p+ul,ul+p,p+dl,dl+p{margin-top:14px}
 ul{padding-left:1.1em}
@@ -25,8 +25,8 @@ li::marker{color:#8b999f}
 dt{color:#e6edf0;font-weight:600}
 dd+dt{margin-top:16px}
 b{color:#e6edf0;font-weight:600}
-a{color:#93afc9;text-decoration:none;overflow-wrap:anywhere}
-a:hover{color:#fff}
+a{color:#e6edf0;text-decoration-color:#8b999f;text-decoration-thickness:1px;text-underline-offset:4px;overflow-wrap:anywhere}
+a:hover{color:#fff;text-decoration-color:#e6edf0}
 a:focus-visible{outline:2px solid #e6edf0;outline-offset:3px}
 footer{padding:20px 0 56px;font-size:.92rem}
 @media(max-width:720px){section{display:block;padding:26px 0}h2{margin-bottom:12px}}
@@ -36,10 +36,10 @@ footer{padding:20px 0 56px;font-size:.92rem}
 <header><div class="in">
 <div class="game">SOFO: Online Horror Co-op</div>
 <h1>Privacy Policy</h1>
-<div class="date">Last updated: December 29, 2026. Developer: zerozcx</div>
+<div class="date">Last updated: January 1, 2027. Developer: zerozcx</div>
 </div></header>
 <main class="in">
-<p class="lead">This policy explains what data the Android game SOFO: Online Horror Co-op, also published as SOFO : Horror and SOFO: Indie Analog Horror Game (the &#8220;Game&#8221;), uses, why, and who receives it. You do not need an account to play. We do not ask for your real name, phone number or email address.</p>
+<p class="lead">This policy explains what data the Android game SOFO: Online Horror Co-op, also published as SOFO : Horror and SOFO: Indie Analog Horror Game (the &#8220;Game&#8221;), uses, why, and who receives it. You can play alone without an account. Online play creates an anonymous account for you, without a password. We do not ask for your real name, phone number or email address.</p>
 
 <section><h2>Age: 18 and over</h2><div>
 <p>The Game is a horror game for adults. It contains blood, injuries and death. It is intended for people aged <b>18 and over</b> and is not directed at children.</p>
@@ -47,20 +47,24 @@ footer{padding:20px 0 56px;font-size:.92rem}
 </div></section>
 
 <section><h2>Data used by the Game</h2><div><dl>
-<dt>Nickname</dt><dd>You choose it yourself. It is stored on your device. In online play it is sent to the other players in your room and shown to them in the game. Please do not use your real name.</dd>
-<dt>Anonymous player ID</dt><dd>Created by Unity when you go online. It lets the service connect you to a room.</dd>
+<dt>Nickname</dt><dd>You choose it yourself. It is stored on your device. In online play it is sent to Unity and shown to the players in your room, to your friends in the Game and, if your room is open, to everyone who looks at the list of open rooms. Please do not use your real name.</dd>
+<dt>Anonymous account</dt><dd>Unity creates a player ID for you when you go online. It connects you to rooms and to your friends.</dd>
+<dt>Friends and blocked players</dt><dd>The list of your friends, friend requests and blocked players, and whether you are online or in a room. Only your friends see that you are online.</dd>
+<dt>Reports</dt><dd>If you report a player, we receive that player&#8217;s ID and the fact of the report.</dd>
+<dt>Progress</dt><dd>Your level, title, daily goals and nights are stored on your device. If Android backup is on, your phone may keep a copy in your own Google account. Players in your room see your level and title.</dd>
 <dt>IP address</dt><dd>Received by the services listed below whenever the Game connects to the internet.</dd>
 <dt>Advertising ID</dt><dd>An identifier of your device that you can reset or delete. It is used to show ads, measure them and prevent fraud.</dd>
 <dt>Device information</dt><dd>Such as model, Android version, screen, language and network type.</dd>
-<dt>Gameplay events</dt><dd>Such as the start and end of a night, the cause of a character&#8217;s death, and ads offered or watched.</dd>
+<dt>Gameplay events</dt><dd>Such as the start and end of a night, the cause of a character&#8217;s death, rooms opened or joined, levels and goals reached, and ads offered or watched.</dd>
 <dt>Technical diagnostics</dt><dd>Errors and performance data that the services below may collect.</dd>
 </dl>
 <p>Game settings are stored on your device. The Game does not request access to your precise location, microphone, camera or contacts.</p>
 </div></section>
 
 <section><h2>Online play</h2><div>
-<p>Rooms for 2 to 4 players work through <b>Unity Authentication</b>, <b>Unity Lobby</b> and <b>Unity Relay</b>. Unity processes your anonymous player ID, IP address and the network traffic of the match in order to connect players.</p>
-<p>The other players in your room see your nickname and what your character does. The Game has no text chat or voice chat.</p>
+<p>Rooms for 2 to 4 players and the friends list work through <b>Unity Authentication, Lobby, Friends</b> and <b>Relay</b>. Unity processes your anonymous player ID, nickname, friends list, IP address and the network traffic of the match in order to connect players.</p>
+<p>The other players in your room see your nickname and what your character does. The Game has no text chat or voice chat, only a fixed set of short phrases.</p>
+<p>Insults, threats, hate, sexual content and advertising are forbidden, in nicknames too. You can report, block or remove a player in the player list. We may block players who break these rules.</p>
 <p><a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a></p>
 </div></section>
 
@@ -77,10 +81,10 @@ footer{padding:20px 0 56px;font-size:.92rem}
 
 <section><h2>Why data is used</h2><div>
 <ul>
-<li>To run online rooms and show nicknames to the players in them.</li>
+<li>To run online rooms and the friends list and show nicknames to other players.</li>
 <li>To show ads and give the reward for watching them.</li>
 <li>To understand how the Game is played, fix errors and improve it.</li>
-<li>To prevent fraud and abuse.</li>
+<li>To review reports and prevent fraud and abuse.</li>
 </ul>
 <p>Where the GDPR applies, we rely on performance of a contract for online play, on consent for personalised ads and for analytics where consent is required, and on our legitimate interest in keeping the Game secure and working.</p>
 </div></section>
@@ -90,6 +94,7 @@ footer{padding:20px 0 56px;font-size:.92rem}
 <li><b>Nickname.</b> You can change it in the Game at any time.</li>
 <li><b>Advertising ID.</b> You can reset or delete it in the Android settings, in the Google or Privacy section under Ads.</li>
 <li><b>Personalised ads.</b> You can opt out on the <a href="https://appodeal.com/sdk-opt-out/">Appodeal opt-out page</a>.</li>
+<li><b>Account.</b> You can delete it in the Game: Profile, Delete account. You can also ask for deletion on the <a href="/delete-account/">account deletion page</a>.</li>
 <li><b>Offline play.</b> You can play alone without the online rooms.</li>
 <li><b>Data on the device.</b> You can remove it by clearing the Game&#8217;s storage or uninstalling the Game.</li>
 </ul>
@@ -98,11 +103,11 @@ footer{padding:20px 0 56px;font-size:.92rem}
 <section><h2>Your rights</h2><div>
 <p><b>European Economic Area, United Kingdom and Switzerland.</b> You may ask for access to your data, its correction, deletion or transfer, restrict or object to its use, and withdraw consent. You may also complain to your local data protection authority.</p>
 <p><b>California.</b> You may ask what data is collected, ask for its deletion, and opt out of its sale or sharing. We do not sell data for money, but passing data to advertising partners may count as a &#8220;sale&#8221; or &#8220;sharing&#8221; under California law. We will not treat you differently for using these rights.</p>
-<p>To use any of these rights, write to <a href="mailto:zero010kll@gmail.com">zero010kll@gmail.com</a>. The Game has no accounts, so we may ask for details, such as your advertising ID, to find the data.</p>
+<p>To use any of these rights, write to <a href="mailto:zero010kll@gmail.com">zero010kll@gmail.com</a>. Accounts are anonymous, so we may ask for your name for friends, for example Name#12345, to find the data.</p>
 </div></section>
 
 <section><h2>Storage and transfer</h2><div>
-<p>We do not run our own servers and do not keep a database of players. Unity, Appodeal and its partners, and Google store data for the periods set in their own policies. They may process it in countries other than yours.</p>
+<p>We do not run our own servers. Your account, nickname and friends list are kept by Unity until you delete the account. Reports and gameplay events are kept in Google Analytics for the period set there. Unity, Appodeal and its partners, and Google store data for the periods set in their own policies. They may process it in countries other than yours.</p>
 <p>No way of sending or storing data is completely secure, so we cannot guarantee absolute security.</p>
 </div></section>
 
@@ -111,7 +116,7 @@ footer{padding:20px 0 56px;font-size:.92rem}
 <p>Developer: zerozcx<br>Email: <a href="mailto:zero010kll@gmail.com">zero010kll@gmail.com</a><br><a href="https://play.google.com/store/apps/details?id=com.zerozcx.sofohorror">SOFO on Google Play</a></p>
 </div></section>
 
-<footer>&#169; 2026 zerozcx</footer>
+<footer>&#169; 2026&#8211;2027 zerozcx</footer>
 </main>
 </body>
 </html>
